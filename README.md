@@ -56,6 +56,48 @@ Toda la información vive en [`data/productos.json`](data/productos.json):
 - **`categorias`**: lista de categorías con `id`, `nombre` e `icono`.
 - **`productos`**: cada producto incluye `id`, `nombre`, `categoria`, `marca`, `precio`, `unidad`, `stock` (`true`/`false`), `destacado`, `descripcion` e `imagen`.
 
+### Varias fotos por producto (carrusel)
+
+Para mostrar varias imágenes del mismo producto en un carrusel deslizable, usa el campo `imagenes` (lista) en lugar de `imagen`:
+
+```json
+{
+  "id": "x-001",
+  "nombre": "Ejemplo con varias fotos",
+  "categoria": "herramientas",
+  "precio": 19900,
+  "imagenes": ["img/foto1.jpg", "img/foto2.jpg", "img/foto3.jpg"]
+}
+```
+
+### Tamaños / referencias con precio (variantes)
+
+Cuando un mismo producto viene en **varios tamaños o referencias** (por ejemplo, el mismo disco en distintas medidas), usa `variantes`. Cada variante aporta su **propia foto al carrusel** y su **precio de venta** al selector de tamaños del detalle:
+
+```json
+{
+  "id": "d-001",
+  "nombre": "Disco de corte para metal",
+  "categoria": "discos",
+  "marca": "Bosch",
+  "unidad": "unidad",
+  "variantes": [
+    { "tamano": "4 1/2\" (115 mm)", "referencia": "REF-002", "precioCosto": 2500, "precio": 4500, "imagen": "img/disco-corte-115.svg" },
+    { "tamano": "7\" (180 mm)",     "referencia": "REF-037", "precioCosto": 4200, "precio": 7500, "imagen": "img/disco-corte-180.svg" }
+  ]
+}
+```
+
+En la tarjeta se muestra **"Desde $…"** y, al abrir el detalle, el cliente elige el tamaño y ve el precio correspondiente; el pedido por WhatsApp incluye el tamaño y la referencia.
+
+### Precio de costo vs. precio de venta
+
+- **`precioCosto`**: es tu **costo** (el que suele venir impreso en las fotos del catálogo mayorista). **No se muestra** al cliente; queda solo como referencia para ti en el JSON.
+- **`precio`**: es el **precio de venta** que sí ve el cliente. Defínelo tú manualmente.
+
+> Si dejas `precio` vacío, el sitio mostrará **"Precio: consultar"** en lugar de un valor.
+
+
 ### Regenerar las imágenes
 
 Si agregas o cambias productos, puedes regenerar las imágenes ilustrativas:

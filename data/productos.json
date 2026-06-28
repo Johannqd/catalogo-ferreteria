@@ -18,7 +18,8 @@
     { "id": "tornilleria", "nombre": "Tornillería", "icono": "🔩" },
     { "id": "construccion", "nombre": "Construcción", "icono": "🧱" },
     { "id": "seguridad", "nombre": "Seguridad", "icono": "🦺" },
-    { "id": "jardin", "nombre": "Jardín", "icono": "🌱" }
+    { "id": "jardin", "nombre": "Jardín", "icono": "🌱" },
+    { "id": "discos", "nombre": "Discos y abrasivos", "icono": "⚙️" }
   ],
   "productos": [
     {
@@ -260,6 +261,32 @@
       "destacado": false,
       "descripcion": "Tijera podadora de tipo bypass con hoja de acero y mango ergonómico.",
       "imagen": "img/podadora.svg"
+    },
+    {
+      "id": "d-001",
+      "nombre": "Disco de corte para metal",
+      "categoria": "discos",
+      "marca": "Bosch",
+      "unidad": "unidad",
+      "stock": true,
+      "destacado": true,
+      "descripcion": "Disco abrasivo para corte de metal. Disponible en varios tamaños (referencias). Desliza las fotos para ver cada tamaño.",
+      "variantes": [
+        {
+          "tamano": "4 1/2\" (115 mm)",
+          "referencia": "REF-002",
+          "precioCosto": 2500,
+          "precio": 4500,
+          "imagen": "img/disco-corte-115.svg"
+        },
+        {
+          "tamano": "7\" (180 mm)",
+          "referencia": "REF-037",
+          "precioCosto": 4200,
+          "precio": 7500,
+          "imagen": "img/disco-corte-180.svg"
+        }
+      ]
     }
   ]
 }
