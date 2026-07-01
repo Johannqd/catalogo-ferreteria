@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bombillo LED 9W luz blanca">
+  <rect width="400" height="300" fill="#fef9e7"/>
+  <circle cx="200" cy="118" r="64" fill="#ffffff" stroke="#d35400" stroke-width="3"/>
+  <text x="200" y="124" font-size="64" text-anchor="middle" dominant-baseline="middle">💡</text>
+  <text x="200" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#2c3e50" text-anchor="middle"><tspan x="200" dy="0">Bombillo LED 9W</tspan><tspan x="200" dy="22">luz blanca</tspan></text>
+</svg>
